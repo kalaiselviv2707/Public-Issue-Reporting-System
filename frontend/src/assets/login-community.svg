@@ -1,0 +1,73 @@
+<svg viewBox="0 0 640 780" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="urbanBg" x1="0" y1="0" x2="640" y2="780" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101114" />
+      <stop offset="52%" stop-color="#1A1D26" />
+      <stop offset="100%" stop-color="#101114" />
+    </linearGradient>
+    <radialGradient id="topPinkGlow" cx="0.78" cy="0.18" r="0.52">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.38" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="midBlueGlow" cx="0.22" cy="0.45" r="0.5">
+      <stop offset="0%" stop-color="#3987FF" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="lowEmeraldGlow" cx="0.65" cy="0.78" r="0.48">
+      <stop offset="0%" stop-color="#16C784" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="bldgGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#282C38" />
+      <stop offset="100%" stop-color="#14161D" />
+    </linearGradient>
+    <linearGradient id="bridgeGlow" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3987FF" />
+      <stop offset="50%" stop-color="#16C784" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="780" fill="url(#urbanBg)" />
+  <rect width="640" height="780" fill="url(#topPinkGlow)" />
+  <rect width="640" height="780" fill="url(#midBlueGlow)" />
+  <rect width="640" height="780" fill="url(#lowEmeraldGlow)" />
+
+  <!-- City Skyline -->
+  <rect x="44" y="300" width="96" height="370" rx="12" fill="url(#bldgGrad)" stroke="#323746" />
+  <rect x="160" y="186" width="124" height="484" rx="14" fill="url(#bldgGrad)" stroke="#3C4354" />
+  <rect x="304" y="122" width="138" height="548" rx="16" fill="url(#bldgGrad)" stroke="#444C5E" />
+  <rect x="462" y="232" width="124" height="438" rx="14" fill="url(#bldgGrad)" stroke="#383E4E" />
+
+  <!-- Vibrant City Windows -->
+  <g fill="#65E6A5" fill-opacity="0.72">
+    <rect x="330" y="160" width="34" height="12" rx="3" />
+    <rect x="382" y="160" width="34" height="12" rx="3" />
+    <rect x="330" y="194" width="34" height="12" rx="3" />
+    <rect x="184" y="222" width="30" height="12" rx="3" />
+  </g>
+  <g fill="#45C5F5" fill-opacity="0.75">
+    <rect x="230" y="222" width="30" height="12" rx="3" />
+    <rect x="184" y="256" width="30" height="12" rx="3" />
+    <rect x="382" y="228" width="34" height="12" rx="3" />
+    <rect x="486" y="268" width="30" height="12" rx="3" />
+  </g>
+  <g fill="#F472B6" fill-opacity="0.75">
+    <rect x="330" y="262" width="34" height="12" rx="3" />
+    <rect x="230" y="256" width="30" height="12" rx="3" />
+    <rect x="532" y="302" width="30" height="12" rx="3" />
+  </g>
+  <g fill="#FFC857" fill-opacity="0.82">
+    <rect x="382" y="194" width="34" height="12" rx="3" />
+    <rect x="70" y="336" width="24" height="10" rx="3" />
+    <rect x="532" y="268" width="30" height="12" rx="3" />
+  </g>
+
+  <!--Glowing Horizon Corridor -->
+  <rect x="0" y="648" width="640" height="4" fill="url(#bridgeGlow)" />
+  <circle cx="92" cy="238" r="24" fill="#FFC857" fill-opacity="0.24" />
+  <circle cx="92" cy="238" r="9" fill="#FF963B" />
+  <path d="M92 262V300" stroke="#B9C2CF" stroke-opacity="0.45" stroke-width="2.5" />
+
+  <rect y="490" width="640" height="290" fill="#101114" fill-opacity="0.58" />
+</svg>

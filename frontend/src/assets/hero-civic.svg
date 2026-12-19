@@ -1,0 +1,84 @@
+<svg viewBox="0 0 720 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="nightSky" x1="0" y1="0" x2="720" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101114" />
+      <stop offset="55%" stop-color="#1A1D24" />
+      <stop offset="100%" stop-color="#101114" />
+    </linearGradient>
+    <radialGradient id="emeraldAura" cx="0.75" cy="0.22" r="0.52">
+      <stop offset="0%" stop-color="#16C784" stop-opacity="0.34" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="pinkAura" cx="0.22" cy="0.76" r="0.52">
+      <stop offset="0%" stop-color="#EC4899" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="blueAura" cx="0.5" cy="0.38" r="0.5">
+      <stop offset="0%" stop-color="#3987FF" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#101114" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="towerGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#282C36" />
+      <stop offset="100%" stop-color="#15171D" />
+    </linearGradient>
+    <linearGradient id="roadBeam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3987FF" />
+      <stop offset="50%" stop-color="#16C784" />
+      <stop offset="100%" stop-color="#EC4899" />
+    </linearGradient>
+  </defs>
+
+  <rect width="720" height="540" rx="24" fill="url(#nightSky)" />
+  <rect width="720" height="540" rx="24" fill="url(#emeraldAura)" />
+  <rect width="720" height="540" rx="24" fill="url(#pinkAura)" />
+  <rect width="720" height="540" rx="24" fill="url(#blueAura)" />
+
+  <!-- City Skyline -->
+  <rect x="42" y="218" width="76" height="236" rx="10" fill="url(#towerGrad)" stroke="#323744" />
+  <rect x="136" y="150" width="98" height="304" rx="12" fill="url(#towerGrad)" stroke="#3B4252" />
+  <rect x="252" y="94" width="126" height="360" rx="14" fill="url(#towerGrad)" stroke="#464E61" />
+  <rect x="396" y="162" width="104" height="292" rx="12" fill="url(#towerGrad)" stroke="#3B4252" />
+  <rect x="518" y="128" width="96" height="326" rx="12" fill="url(#towerGrad)" stroke="#373D4C" />
+  <rect x="630" y="224" width="54" height="230" rx="10" fill="url(#towerGrad)" stroke="#323744" />
+
+  <!-- Colourful lit windows -->
+  <g fill="#65E6A5" fill-opacity="0.72">
+    <rect x="274" y="128" width="28" height="10" rx="3" />
+    <rect x="322" y="128" width="28" height="10" rx="3" />
+    <rect x="274" y="156" width="28" height="10" rx="3" />
+    <rect x="536" y="160" width="24" height="10" rx="3" />
+  </g>
+  <g fill="#45C5F5" fill-opacity="0.75">
+    <rect x="156" y="180" width="24" height="10" rx="3" />
+    <rect x="192" y="180" width="24" height="10" rx="3" />
+    <rect x="322" y="184" width="28" height="10" rx="3" />
+    <rect x="418" y="192" width="24" height="10" rx="3" />
+  </g>
+  <g fill="#F472B6" fill-opacity="0.72">
+    <rect x="274" y="184" width="28" height="10" rx="3" />
+    <rect x="454" y="222" width="24" height="10" rx="3" />
+    <rect x="570" y="190" width="24" height="10" rx="3" />
+  </g>
+  <g fill="#FFC857" fill-opacity="0.78">
+    <rect x="192" y="210" width="24" height="10" rx="3" />
+    <rect x="322" y="212" width="28" height="10" rx="3" />
+    <rect x="418" y="252" width="24" height="10" rx="3" />
+  </g>
+
+  <!-- Smart Transit Road -->
+  <rect x="24" y="440" width="672" height="58" rx="14" fill="#181A20" stroke="#2D323E" />
+  <rect x="44" y="467" width="632" height="4" rx="2" fill="url(#roadBeam)" />
+
+  <!-- Telemetry Nodes -->
+  <circle cx="185" cy="150" r="8" fill="#45C5F5" />
+  <circle cx="185" cy="150" r="18" stroke="#3987FF" stroke-opacity="0.55" stroke-width="2" />
+
+  <circle cx="315" cy="94" r="9" fill="#65E6A5" />
+  <circle cx="315" cy="94" r="20" stroke="#16C784" stroke-opacity="0.55" stroke-width="2" />
+
+  <circle cx="448" cy="162" r="8" fill="#F472B6" />
+  <circle cx="448" cy="162" r="18" stroke="#EC4899" stroke-opacity="0.55" stroke-width="2" />
+
+  <path d="M185 150 Q250 76 315 94" stroke="#45C5F5" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="5 5" />
+  <path d="M315 94 Q384 98 448 162" stroke="#F472B6" stroke-opacity="0.7" stroke-width="2" stroke-dasharray="5 5" />
+</svg>
