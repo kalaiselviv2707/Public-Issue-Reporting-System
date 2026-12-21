@@ -1,6 +1,4 @@
-
 const mongoose = require('mongoose');
-require('dotenv').config();
 
 mongoose.connect(process.env.MONGO_URI)
 .then(() => {
@@ -9,3 +7,5 @@ mongoose.connect(process.env.MONGO_URI)
 .catch((err) => {
     console.log("MongoDB Connection Error:", err.message);
 });
+
+module.exports = mongoose;
